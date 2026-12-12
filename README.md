@@ -1,8 +1,8 @@
-# Hi, I'm Nawres Ben Miled 👋
+# Hello, I'm Nawres Ben Miled
 
-### Data Analyst | Final-Year Master's Student in Big Data Analytics and Management
+### Data Analyst | Business Intelligence Analyst
 
-I'm a data analyst completing the last year of my master's at Bahçeşehir University.
+I'm a data analyst completing the last year of my master in  Big Data Analytics and Management at Bahçeşehir University.
 Alongside my studies, I invest seriously in hands-on projects, turning real datasets into clear answers and learning new tools by building with them.
 
 ---
@@ -10,10 +10,8 @@ Alongside my studies, I invest seriously in hands-on projects, turning real data
 ## 🚀 About Me
 
 - 📊 Data analyst with a focus on business questions and honest results
-- 🎓 Final year, MSc in Big Data Analytics and Management
-- 🛠️ Building projects in marketing analytics, machine learning and real-time data
-- 🌱 Currently strengthening my SQL and dashboard skills
 - 🤝 Open to data analyst roles, internships and collaborations
+- 🌍 Open to remote opportunities, internships, and collaborations
 - 📍 Istanbul, Türkiye
 
 ---
